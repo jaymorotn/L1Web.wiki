@@ -4,4 +4,4 @@ You will loose if you touch the objects that are moving around on the road and y
 
 You will get 3 lives and if you die the times then you lose but if you get there without dying 3 times then you win.
 
-
+I will make sure that the character cant wrap around and when it hits side it stays there
